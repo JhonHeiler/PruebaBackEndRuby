@@ -16,7 +16,7 @@ gem "active_model_serializers", "~> 0.10.0"
 
 # JSON APIs (JBuilder) - opcional
 # gem "jbuilder"
-gem 'graphql', '~> 2.0'
+gem 'graphql', '~> 2.5'
 # Zona horaria para Windows
 gem "tzinfo-data", platforms: %i[windows jruby]
 gem 'graphiql-rails', group: :development
