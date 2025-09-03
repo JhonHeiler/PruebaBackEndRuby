@@ -6,7 +6,7 @@ ruby '3.2.2'
 gem "rails", "~> 8.0.2"
 
 # PostgreSQL
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.6"
 
 # Servidor web
 gem "puma", ">= 5.0"
